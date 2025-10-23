@@ -1,0 +1,25 @@
+{
+	"name": "auth-azcli",
+	"displayName": "Azure CLI Authentication",
+	"description": "Authentication plugin using tokens generated with the az CLI.",
+	"version": "0.1.0",
+	"license": "MIT",
+	"private": true,
+	"scripts": {
+		"build": "yaakcli build",
+		"format": "biome format --write"
+	},
+	"devDependencies": {
+		"@biomejs/biome": "2.2.7",
+		"@types/node": "24.9.1",
+		"@yaakapp/cli": "0.3.1",
+		"typescript": "5.9.3",
+		"vitest": "4.0.1"
+	},
+	"dependencies": {
+		"@yaakapp/api": "0.7.0"
+	},
+	"trustedDependencies": [
+		"@yaakapp/cli"
+	]
+}
